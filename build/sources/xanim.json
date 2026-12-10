@@ -1,0 +1,163 @@
+{
+  "module": "xanim",
+  "original_sha256": "0aad656d14b48aa39dc77b6cbdc6278f2bda8c1e263a9202e66d739950425bbd",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DXANIM_EXPORTS",
+      "/GS",
+      "/Oy-"
+    ],
+    "gs_ehs_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DXANIM_EXPORTS",
+      "/GS",
+      "/EHs",
+      "/Oy-"
+    ],
+    "gs_ehsc_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DXANIM_EXPORTS",
+      "/GS",
+      "/EHsc",
+      "/Oy-"
+    ],
+    "gs_ehsc": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DXANIM_EXPORTS",
+      "/GS",
+      "/EHsc"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/xanim/animation.cpp",
+      "obj": "animation.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/shared/vc8_2007/assertive.cpp",
+      "obj": "assertive.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/xanim/buildmds.cpp",
+      "obj": "buildmds.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/xanim/cmdlib.cpp",
+      "obj": "cmdlib.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/xanim/com_math.cpp",
+      "obj": "com_math.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/xconverter/q_parse.cpp",
+      "obj": "q_parse.obj",
+      "flags": "gs_oyoff"
+    },
+    {
+      "source": "src/xanim/q_shared.cpp",
+      "obj": "q_shared.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/xconverter/script.cpp",
+      "obj": "script.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/xanim/xanimconverter.cpp",
+      "obj": "xanimconverter.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/xmodel/collvec.cpp",
+      "obj": "collvec.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/xmodel/tangentspace.cpp",
+      "obj": "tangentspace.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/xanim/model_surface.cpp",
+      "obj": "model_surface.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/xanim/model_export.cpp",
+      "obj": "model_export.obj",
+      "flags": "gs_ehs_oyoff"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "winmm.lib",
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "92cda746",
+    "export.timestamp": "92cda746"
+  }
+}

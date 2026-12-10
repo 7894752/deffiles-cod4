@@ -1,0 +1,45 @@
+{
+  "module": "configstringconvert",
+  "original_sha256": "2001ba238441c934fe501d342c90da638f63d4b24628fca581743783af5dd5f5",
+  "toolchain": "vc71",
+  "compile_flag_sets": {
+    "nogs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DCONFIGSTRINGCONVERT_EXPORTS"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "nogs"
+    },
+    {
+      "source": "src/configstringconvert/configstringconvert.cpp",
+      "obj": "configstringconvert.obj",
+      "flags": "nogs"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib"
+  ],
+  "original_stamp": {
+    "coff.timestamp": "eaa14f45",
+    "export.timestamp": "eaa14f45"
+  }
+}

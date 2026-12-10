@@ -1,0 +1,82 @@
+{
+  "module": "material_properties",
+  "original_sha256": "07ed769223f033b5c5d88e7873f5316620762694efbf9f75a6fc742600a7fd52",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs_eh": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DMATERIAL_PROPERTIES_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/material_properties/com_shared.cpp",
+      "obj": "com_shared.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/image_utils.cpp",
+      "obj": "image_utils.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/material_properties.cpp",
+      "obj": "material_properties.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/thirdparty/rsa_md4_1991_1992/md4.cpp",
+      "obj": "md4.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/mtl_surf_parms.cpp",
+      "obj": "mtl_surf_parms.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/utils.cpp",
+      "obj": "utils.obj",
+      "flags": "gs_eh"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000",
+    "/DEBUG",
+    "/OPT:REF",
+    "/OPT:ICF",
+    "/PDBALTPATH:C:\\Trees\\cod3\\cod3src\\converters\\material_properties\\Release\\material_properties.pdb"
+  ],
+  "link_libraries": [
+    "kernel32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "include_dirs": [
+    "${DXSDK_AUG2007}/Include"
+  ],
+  "original_stamp": {
+    "coff.timestamp": "02bba746",
+    "export.timestamp": "02bba746",
+    "debug.0.type2.size109.timestamp": "02bba746",
+    "debug.0.type2.size109.rsds.guid": "a44a15e60fbfa141833abcc30f57ce8d",
+    "debug.0.type2.size109.rsds.age": "01000000"
+  }
+}

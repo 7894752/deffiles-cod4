@@ -1,0 +1,82 @@
+{
+  "module": "aitype",
+  "original_sha256": "f7e50640a5a994bf004d0d955a388a84e62e36c6cbbfd19acab0f373d636c7cf",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs_ehsc_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/Oy-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DAITYPE_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ],
+    "gs_ehsc": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DAITYPE_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/aitype/aitype.cpp",
+      "obj": "aitype.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/shared/vc8/assertive.cpp",
+      "obj": "assertive.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/aitype/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/shared/vc8/utils.cpp",
+      "obj": "utils.obj",
+      "flags": "gs_ehsc_oyoff"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "5c4c7b46",
+    "export.timestamp": "5c4c7b46"
+  }
+}

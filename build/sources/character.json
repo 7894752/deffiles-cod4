@@ -1,0 +1,89 @@
+{
+  "module": "character",
+  "original_sha256": "cf36ba8e304445d402b2f45999ca8ec9453f39cec61fe7148dd5cf996e016e30",
+  "toolchain": "vc71",
+  "compile_flag_sets": {
+    "nogs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DCHARACTER_EXPORTS"
+    ],
+    "nogs_ehsc_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DCHARACTER_EXPORTS",
+      "/EHsc",
+      "/Oy-"
+    ],
+    "nogs_ehsc_oyoff_ob2": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob2",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DCHARACTER_EXPORTS",
+      "/EHsc",
+      "/Oy-"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/character/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "nogs_ehsc_oyoff"
+    },
+    {
+      "source": "src/shared/vc71/assertive.cpp",
+      "obj": "assertive.obj",
+      "flags": "nogs_ehsc_oyoff_ob2"
+    },
+    {
+      "source": "src/character/character.cpp",
+      "obj": "character.obj",
+      "flags": "nogs_ehsc_oyoff"
+    },
+    {
+      "source": "src/shared/vc71/utils.cpp",
+      "obj": "utils.obj",
+      "flags": "nogs_ehsc_oyoff"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib"
+  ],
+  "original_stamp": {
+    "coff.timestamp": "eca14f45",
+    "export.timestamp": "eca14f45"
+  }
+}

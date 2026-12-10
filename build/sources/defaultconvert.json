@@ -1,0 +1,45 @@
+{
+  "module": "defaultconvert",
+  "original_sha256": "bc3305f0a1a91a73799f7b16896f3c5502948b2f8fbed481b2447a41f33dee12",
+  "toolchain": "vc71",
+  "compile_flag_sets": {
+    "nogs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DDEFAULTCONVERT_EXPORTS"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "nogs"
+    },
+    {
+      "source": "src/defaultconvert/defaultconvert.cpp",
+      "obj": "defaultconvert.obj",
+      "flags": "nogs"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib"
+  ],
+  "original_stamp": {
+    "coff.timestamp": "e8a14f45",
+    "export.timestamp": "e8a14f45"
+  }
+}
